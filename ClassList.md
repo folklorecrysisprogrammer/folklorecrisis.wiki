@@ -5,13 +5,13 @@
 * Component
 * Coroutine
 * DebugMessage
-* Director
+* [Director](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Director)
 * ExclusiveList
 * Fps
-* GameObject
+* [GameObject](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/GameObject)
 * KeyControl
 * Letter
-* Node
+* [Node](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Node)
 * Scene
 * Shape
 * Sprite
