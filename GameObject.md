@@ -23,25 +23,21 @@
 |名前|属性|概要|
 |:--|:--|:--|
 |**AddComponent**|_public void_|componentsにCorotine型のクラスを追加します。|
+||_public virtual void DrawEnable() { drawFlag = true; }
+||_public virtual void DrawDisable() { drawFlag = false; }
+||_public virtual void Pause(){ pauseFlag = true; }
+||_public virtual void Resume() { pauseFlag = false; }
 
-## Class
-|名前|属性|概要|
-|:--|:--|:--|
-        public Vect LocalPos { get { return localPos; }set { localPos = value; UpdateLocalPos(); } }
-        public double LocalPosX { get { return localPos.x; }set { localPos.x = value; UpdateLocalPos(); } }
-        public double LocalPosY { get { return localPos.y; }set { localPos.y = value; UpdateLocalPos(); } }
-        public Vect XAxes { get { return xAxes; }set { xAxes = value; } }
-        public Vect YAxes { get { return new Vect(-xAxes.y, xAxes.x); } }
-        public virtual double Angle { get { return angle; } set { angle = value; UpdateAngle(); } }
-        public Vect Scale { get { return scale; } set { scale = value; UpdateScale(); } }
-        public virtual byte Opacity { get { return opacity; } set { opacity = value; } }
-        public bool DrawFlag { get { return drawFlag;} }
-        //描画を有効化
-        public virtual void DrawEnable() { drawFlag = true; }
-        //描画を無効化
-        public virtual void DrawDisable() { drawFlag = false; }
-        //一時停止
-        public virtual void Pause(){ pauseFlag = true; }
-        //再開
-        public virtual void Resume() { pauseFlag = false; }
-        public bool DisposedFlag { get { return disposedFlag; } } ~GameObject() { Dispose(true); }
+## Propertys
+|名前|属性|get|set|
+|:--|:--|:--|:--|
+|LocalPos|_public Vect_|localPos|localPos = value; UpdateLocalPos()|
+|LocalPosX|_public double_|localPos.x|localPos.x = value; UpdateLocalPos()|
+|LocalPosY|_public double_|localPos.y|localPos.y = value; UpdateLocalPos()|
+|XAxes|_public Vect_|xAxes|xAxes = value|
+|YAxes|_public Vect_|new Vect(-xAxes.y, xAxes.x)||
+|Angle|_public virtual double_|angle|angle = value; UpdateAngle()|
+|Scale|_public Vect_|scale|scale = value; UpdateScale()|
+|Opacity|_public virtual byte_|opacity|opacity = value|
+|DrawFlag|_public bool_|drawFlag||
+|DisposedFlag|_public bool_|disposedFlag||
