@@ -39,13 +39,16 @@
 ## Functions
 |名前|属性|概要|
 |:--|:--|:--|
-|**AddComponent**|_public void_|componentsにCorotine型のクラスを追加します。|
-|**DrawEnable**|_public virtual void_|{ drawFlag = true; }|
-|**DrawDisable**|_public virtual void_|{ drawFlag = false; }|
-|**Pause**|_public virtual void_|{ pauseFlag = true; }|
-|**Resume**|_public virtual void_|{ pauseFlag = false; }|
-|**LoopDo**|_public virtual void_|コルーチン+コンポーネント実行|
-|**Dispose**|_public void_|終了処理（公開）|
+|**AddComponent()**|_public void_|componentsにCorotine型のクラスを追加します。|
+|**DrawEnable()**|_public virtual void_|{ drawFlag = true; }|
+|**DrawDisable()**|_public virtual void_|{ drawFlag = false; }|
+|**Pause()**|_public virtual void_|{ pauseFlag = true; }|
+|**Resume()**|_public virtual void_|{ pauseFlag = false; }|
+|**LoopDo()**|_public virtual void_|コルーチン+コンポーネント実行|
+|**Dispose()**|_public void_|終了処理（公開）|
 |**Dispose(bool isFinalize)**|_protected virtual void_|終了処理（内部）、継承用|
-|**~GameObject**|_void_|Dispose(true)|
+|**~GameObject()**|_void_|Dispose(true)|
 
+|**UpdateAngle()**|_protected virtual void_|Angleが変更された場合に実行される。|
+|**UpdateLocalPos()**|_protected virtual void_|LocalPosが変更された場合に実行される。|
+|**UpdateScale()**|_protected virtual void_|Scaleが変更された場合に実行される。|
