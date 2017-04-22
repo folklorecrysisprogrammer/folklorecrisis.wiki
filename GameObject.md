@@ -48,7 +48,7 @@
 |**Dispose()**|_public void_|終了処理（公開）|
 |**Dispose(bool isFinalize)**|_protected virtual void_|終了処理（内部）、継承用|
 |**~GameObject()**|_void_|Dispose(true)|
-
+||||
 |**UpdateAngle()**|_protected virtual void_|Angleが変更された場合に実行される。|
 |**UpdateLocalPos()**|_protected virtual void_|LocalPosが変更された場合に実行される。|
 |**UpdateScale()**|_protected virtual void_|Scaleが変更された場合に実行される。|
