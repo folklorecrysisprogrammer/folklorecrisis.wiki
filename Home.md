@@ -5,3 +5,13 @@ dxlibex（以降、本ライブラリと呼称）は、DXライブラリを基�
 **本wikiのページは、Folklorecrisisのプログラマ陣以外は編集しないでください。**
 
 [Template](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Template)
+
+次回更新予定：
+Colision
+Component
+NodeEvent
+Scene
+SubSceneList
+Sprite
+Shape
+Texture
