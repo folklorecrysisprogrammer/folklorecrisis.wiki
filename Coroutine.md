@@ -4,7 +4,7 @@ Update関数を実行、管理しているクラスです。
 ***
 
 ### Variables
-|名前|属性||概要|
+|名前|属性|初期値|概要|
 |:--|:--|:--|:--|
 |**ie**|_private IEnumerator_||Update関数をコレクションするための変数。|
 |**wait**|_private int_|0|UpdateDo関数の待機時間を受け取る。|
