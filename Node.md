@@ -28,11 +28,11 @@
 |**UpdateXAxes()**|_private void_|X軸を更新します。|
 |**GetAllChildren()**|_public List<Node>_|return childList.GetList()|
 |**SetParent(Node _parent)**|_private void_|親Nodeをセットします。|
-|**AddChild([Node_1],[int_1])**|_public void_|子を追加します。|
-|**RemoveChild([Node_1])**|_public void_|子を外します。|
+|**AddChild(Node child,int _layer=0)**|_public void_|子を追加します。|
+|**RemoveChild(Node child)**|_public void_|子を外します。|
 |**RemoveFromParent()**|_public void_|親から自分を外します。|
 |**LoopDo()**|_public sealed override void_|毎ループ行われる処理。|
-|**Dispose([bool_1])**|_protected override void_|終了処理|
+|**Dispose(bool isFinalize)**|_protected override void_|終了処理|
 |**DrawEnable()**|public sealed override void|描画有効化|
 |**DrawDisable()**|public sealed override void|描画無効化|
 |**Pause()**|_public sealed override void_|一時停止|
