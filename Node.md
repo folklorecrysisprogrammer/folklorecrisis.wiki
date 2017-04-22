@@ -1,4 +1,4 @@
-#このページは編集途中の物です。
+# このページは編集途中の物です。
 
 ## Description
 このクラスは[GameObject](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/GameObject)とを継承しています。
