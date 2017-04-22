@@ -1,7 +1,7 @@
 # このページは編集途中の物です。
 
 ## Description
-このクラスは[](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/GameObject)とを継承しています。
+このクラスは[Component<Sprite>](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Component)とを継承しています。
 
 ***
 
