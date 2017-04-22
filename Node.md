@@ -17,9 +17,9 @@
 |:--|:--|:--|:--|
 |**Layer**|_public int_|layer||
 |**Parent**|_public Node_|parent||
-|**GlobalPos**|_public Vect_|Atode||
-|**GlobalAngle**|_public double_|Atode||
-|**GlobalOpacity**|_public byte_|Atode||
+|**GlobalPos**|_public Vect_|||
+|**GlobalAngle**|_public double_|||
+|**GlobalOpacity**|_public byte_|||
 |**Angle**|_public override double_|angle|base.Angle = value; UpdateXAxes()|
 
 ## Functions
