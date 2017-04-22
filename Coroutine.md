@@ -12,6 +12,6 @@ Update関数を実行、管理しているクラスです。
 ### Functions
 |名前|属性|概要|
 |:--|:--|:--|
-|**Update**|_public virtual IEnumerator_|継承先のオブジェクトで毎フレーム行う処理がある場合、これをオーバーライドする。|
-|**Coroutine**|_public_|ieにUpdate関数を代入する関数。|
-|**UpdateDo**|_public void_|Update関数を実行する関数。|
+|**Update()**|_public virtual IEnumerator_|継承先のオブジェクトで毎フレーム行う処理がある場合、これをオーバーライドする。|
+|**Coroutine()**|_public_|ieにUpdate関数を代入する関数。|
+|**UpdateDo()**|_public void_|Update関数を実行する関数。|
