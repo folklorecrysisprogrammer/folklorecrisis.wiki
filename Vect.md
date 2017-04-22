@@ -10,7 +10,6 @@ Vectクラス。
 |:--|:--|:--|:--|
 |**x**|_public double_||x座標？|
 |**y**|_public double_||y座標？|
-|**speed**|_private uint_|0|コマ送りの速さ（フレーム単位）|
 
 ## Functions
 |名前|属性|概要|
