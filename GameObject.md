@@ -9,7 +9,7 @@
 |名前|属性|概要|
 |:--|:--|:--|
 |**components**|_List<Corotine>_|Corotine型のリストです。|
-|**tag**|_public virtual int_||
+|**tag**|_public virtual int_|まだ実装中です。|
 |**localPos**|_protected Vect_||
 |**offsetPos**|_public Vect_||
 |**xAxes**|_private Vect_||
