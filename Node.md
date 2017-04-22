@@ -12,6 +12,16 @@
 |**parent**|_private Node_||
 |**childList**|_private ChildList_||
 
+## Propertys
+|名前|属性|get|set|
+|:--|:--|:--|:--|
+|**Layer**|_public int_|layer||
+|**Parent**|_public Node_|parent||
+|**GlobalPos**|_public Vect_|Atode||
+|**GlobalAngle**|_public double_|Atode||
+|**GlobalOpacity**|_public byte_|Atode||
+|**Angle**|_public override double_|angle|base.Angle = value; UpdateXAxes()|
+
 ## Functions
 |名前|属性|概要|
 |:--|:--|:--|
@@ -27,13 +37,3 @@
 |**DrawDisable()**|public sealed override void|描画無効化|
 |**Pause()**|_public sealed override void_|一時停止|
 |**Resume()**|_public sealed override void_|再開|
-
-## Propertys
-|名前|属性|get|set|
-|:--|:--|:--|:--|
-|**Layer**|_public int_|layer||
-|**Parent**|_public Node_|parent||
-|**GlobalPos**|_public Vect_|Atode||
-|**GlobalAngle**|_public double_|Atode||
-|**GlobalOpacity**|_public byte_|Atode||
-|**Angle**|_public override double_|angle|base.Angle = value; UpdateXAxes()|
