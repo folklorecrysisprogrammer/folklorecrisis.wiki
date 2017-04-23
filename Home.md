@@ -8,8 +8,6 @@ dxlibex（以降、本ライブラリと呼称）は、DXライブラリを基�
 
 次回更新予定：
 Colision
-Component
-NodeEvent
 Scene
 SubSceneList
 Sprite
