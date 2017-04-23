@@ -1,7 +1,7 @@
 # このページは編集途中の物です。
 
 ## Description
-このクラスは[GameObject](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/GameObject)とを継承しています。
+このクラスは[GameObject](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/GameObject)を継承しています。
 
 ***
 
@@ -37,3 +37,6 @@
 |**DrawDisable()**|public sealed override void|描画無効化|
 |**Pause()**|_public sealed override void_|一時停止|
 |**Resume()**|_public sealed override void_|再開|
+||||
+|**Attach()**|_protected virtual void_|親に取り付けられた際に呼ばれる関数です。|
+|**Detach()**|_protected virtual void_|親から取り外された際に呼ばれる関数です。|
