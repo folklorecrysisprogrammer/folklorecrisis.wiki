@@ -1,5 +1,3 @@
-# このページは編集途中の物です。
-
 ## Description
 このクラスは[Node](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Node)を継承しています。
 
