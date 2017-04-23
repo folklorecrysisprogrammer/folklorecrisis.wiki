@@ -22,5 +22,6 @@
 * [TextBox](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/TextBox)
 * [Texture](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Texture)
 * [TextureCache](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/TextureCache)
+* [TextureCore](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/TextureCore)
 * [Utility](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Utility)
 * [Vect](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Vect)
