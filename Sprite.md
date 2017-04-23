@@ -1,15 +1,16 @@
 # このページは編集途中の物です。
 
 ## Description
+このクラスは[Colision](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Colision)を継承しています。
 
 ***
 
 ## Variables
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
-|**texture**|_private Texture_|null||
-|**gh**|_private int_|||
-|**rect**|_private Size_|||
+|**texture**|_private Texture_|null|テクスチャークラス参照。|
+|**gh**|_private int_||グラフィックハンドルを格納します。（要らない子らしい）|
+|**rect**|_private Size_||テクスチャーの縦幅と横幅。|
 
 ## Propertys
 |名前|属性|get|set|
