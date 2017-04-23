@@ -1,5 +1,5 @@
 ## Description
-このクラスは[ExclusiveList](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/ExclusiveList)
+このクラスは[ExclusiveList](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/ExclusiveList)<List<Scene>,Scene>
 
 ***
 
