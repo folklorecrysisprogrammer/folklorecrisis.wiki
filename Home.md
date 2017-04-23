@@ -7,9 +7,3 @@ dxlibex（以降、本ライブラリと呼称）は、DXライブラリを基�
 [Template](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Template)
 
 次回更新予定：
-Colision
-Scene
-SubSceneList
-Sprite
-Shape
-Texture
