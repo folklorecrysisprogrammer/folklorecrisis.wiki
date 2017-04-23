@@ -8,7 +8,7 @@
 ## Variables
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
-|**components**|_List<Coroutine>_|new List<Coroutine>()|Corotine型のリストです。|
+|**components**|_List<[Coroutine](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Coroutine)>_|new List<[Coroutine](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Coroutine)>()|Corotine型のリストです。|
 |**tag**|_public virtual int_|0|まだ実装中です。|
 |**localPos**|_protected Vect_|||
 |**offsetPos**|_public Vect_|||
