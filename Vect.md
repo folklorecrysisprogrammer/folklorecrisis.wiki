@@ -8,8 +8,8 @@ Vectクラス。
 ## Variables
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
-|**x**|_public double_||x座標？|
-|**y**|_public double_||y座標？|
+|**x**|_public double_|||
+|**y**|_public double_|||
 
 ## Functions
 |名前|属性|概要|
