@@ -40,3 +40,9 @@
 ||||
 |**Attach()**|_protected virtual void_|親に取り付けられた際に呼ばれる関数です。|
 |**Detach()**|_protected virtual void_|親から取り外された際に呼ばれる関数です。|
+
+>**LayerNode** _struct_
+>layerを保存する形式。
+>>**node** _public Node_<br>
+>>**layer** _public readonly int_<br>
+>>**LayerNode(Node _node)** _public_
