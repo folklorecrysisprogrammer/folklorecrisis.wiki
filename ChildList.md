@@ -8,5 +8,8 @@
 ## Functions
 |名前|属性|概要|
 |:--|:--|:--|
-|****|__||
-|****|__||
+|**ChildLoopDo()**|_public void_|全ての子NodeのLoopDo()を呼ぶ。|
+|**DisposeAllChildren()**|_public void_|全ての子を終了する。|
+|**Add(LayerNode child)**|_protected override void_|リストにNodeを追加する。|
+|**Remove(LayerNode child)**|_protected override void_|リストにNodeを削除する。|
+|**GetList()**|_public List<Node>_|全ての子Nodeを渡す。|
