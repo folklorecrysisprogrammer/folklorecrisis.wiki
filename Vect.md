@@ -25,9 +25,6 @@ Vectの構造体。
 |**MakeAngle(double angle)**|_static public Vect_|return new Vect(Math.Cos(Utility.DegToRad(angle)), Math.Sin(Utility.DegToRad(angle)))|
 
 ## Operators
-|***(double scale,Vect v)**|_public static Vect operator_|new Vect(v.x * scale,v.y * scale)|
-|***(Vect v,double scale)**|_public static Vect operator_|new Vect(v.x * scale,v.y * scale)|
-
 >**Vect同士の足し算**<br>
 >new Vect(左辺+右辺)を返します。
 
