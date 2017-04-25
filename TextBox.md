@@ -1,5 +1,3 @@
-# このページは編集途中の物です。
-
 ## Description
 このクラスは[Colision](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Colision)を継承しています。
 
