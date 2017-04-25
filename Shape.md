@@ -14,6 +14,6 @@
 |:--|:--|:--|
 |**Shape(Node _node)**|_public_|nodeに引数を代入します。|
 |**DebugDraw()**|_public abstract void_|デバッグ時の描画関数。<br>また、任意でオーバーライド出来ます。|
-|**CheckHit(Shape shape)**|_public abstract bool_|シェイプとの衝突判定を返します。<br>また、任意でオーバーライド出来ます。|
-|**CheckHit(Rect shape)**|_public abstract bool_|四角形との衝突判定を返します。<br>また、任意でオーバーライド出来ます。|
-|**CheckHit(Point shape)**|_public abstract bool_|点との衝突判定を返します。<br>また、任意でオーバーライド出来ます。|
+|**CheckHit(Shape shape)**|_public abstract bool_|引数との衝突判定を返します。<br>また、任意でオーバーライド出来ます。|
+|**CheckHit(Rect shape)**|_public abstract bool_|引数との衝突判定を返します。<br>また、任意でオーバーライド出来ます。|
+|**CheckHit(Point shape)**|_public abstract bool_|引数との衝突判定を返します。<br>また、任意でオーバーライド出来ます。|
