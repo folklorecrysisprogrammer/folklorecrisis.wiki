@@ -8,13 +8,13 @@ Sizeは構造体です。
 ## Variables
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
-|**size**|_private Vect_|||
+|**size**|_private Vect_||サイズ保存用の構造体。|
 
 ## Propertys
-|名前|属性|get|set|
-|:--|:--|:--|:--|
-|**Width**|_public double_|size.x|size.x = value|
-|**Height**|_public double_|size.y|size.y = value|
+|名前|属性|概要|
+|:--|:--|:--|
+|**Width**|_public double_|size.xの値を取得、代入します。|
+|**Height**|_public double_|size.yの値を取得、代入します。|
 
 ## Functions
 |名前|属性|概要|
