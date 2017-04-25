@@ -7,7 +7,7 @@
 ## Variables
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
-|**point**|_private Point_|new Point(new Node())|マウスポインタの位置を保存します。|
+|**point**|_private [Point](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Point)_|new [Point](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Point)(new [Node](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Node)())|マウスポインタの位置を保存します。|
 |**MouseDown**|_public event Handler_||イベントハンドラーです。|
 
 ## Functions
