@@ -9,9 +9,9 @@
 |**textureCore**|_private TextureCore_|null|TextureCoreを保存します。|
 
 ## Propertys
-|名前|属性|get|set|
-|:--|:--|:--|:--|
-|**Gh**|_public int_|textureCore.Gh|グラフィックハンドルを返します。|
+|名前|属性|概要|
+|:--|:--|:--|
+|**Gh**|_public int_|グラフィックハンドルを返します。|
 
 ## Functions
 |名前|属性|概要|
