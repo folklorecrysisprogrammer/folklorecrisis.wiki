@@ -13,3 +13,9 @@
 |**Add(LayerNode child)**|_protected override void_|リストにNodeを追加する。|
 |**Remove(LayerNode child)**|_protected override void_|リストにNodeを削除する。|
 |**GetList()**|_public List<Node>_|全ての子Nodeを渡す。|
+
+>**LayerNode** _struct_
+>layerを保存する形式。
+>>**node** _public Node_<br>
+>>**layer** _public readonly int_<br>
+>>**LayerNode(Node _node)** _public_
