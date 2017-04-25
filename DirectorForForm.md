@@ -16,5 +16,5 @@ Formと連携したい時にはDirectorではなく、このクラスを使用�
 |**StartLoop(Form mainForm,[Scene](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Scene) _mainScene)**|_static public void_|_mainSceneを追加した後、フォームと連携してメインループを起動します。|
 |**StartLoop(Form mainForm)**|_static public void_|フォームと連携してメインループを起動します。|
 |**MainLoop(Form mainForm)**|_static private void_|フォームと連携するメインループ。|
-|**AddSubScene([Scene](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Scene) scene)**|_static public void_|サブシーンを追加。|
-|**RemoveSubScene([Scene](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Scene) scene)**|_static public void_|サブシーンを外す。|
+|**AddSubScene([Scene](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Scene) scene)**|_static public void_|シーンを追加。|
+|**RemoveSubScene([Scene](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Scene) scene)**|_static public void_|シーンを外す。|
