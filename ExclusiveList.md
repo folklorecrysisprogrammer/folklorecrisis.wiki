@@ -2,7 +2,7 @@
 排他制御可能なList。<br>
 このクラスは、外部からListTypeとItemTypeを受け取ります。
 
-継承先として、[ChildList](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/ChildList)、[SubSceneList](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/SubSceneList)
+継承先として、[ChildList](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/ChildList)、[SubSceneList](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/SubSceneList)があります。
 
 ***
 
