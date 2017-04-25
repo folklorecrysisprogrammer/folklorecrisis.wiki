@@ -10,10 +10,10 @@
 |**DisposeAllChildren()**|_public void_|全ての子を終了する。|
 |**Add(LayerNode child)**|_protected override void_|リストにNodeを追加する。|
 |**Remove(LayerNode child)**|_protected override void_|リストにNodeを削除する。|
-|**GetList()**|_public List<Node>_|全ての子Nodeを渡す。|
+|**GetList()**|_public List<[Node](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Node)>_|全ての子Nodeを渡す。|
 
 >**LayerNode** _struct_
 >layerを保存する形式。
->>**node** _public Node_<br>
+>>**node** _public [Node](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Node)_<br>
 >>**layer** _public readonly int_<br>
->>**LayerNode(Node _node)** _public_
+>>**LayerNode([Node](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Node) _node)** _public_
