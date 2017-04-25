@@ -1,7 +1,8 @@
 # このページは編集途中の物です。
 
 ## Description
-このクラスは[Component](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Component)と[Sprite](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Colision)を継承しています。
+このクラスは[Component](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Component)を継承しています。<br>
+また、このクラスは[Colision](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Colision)以外のクラスにはコンポーネントとして取り付けられません。
 
 ***
 
