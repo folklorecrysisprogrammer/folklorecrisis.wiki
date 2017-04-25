@@ -37,7 +37,7 @@
 |**AddChild(Node child,int _layer=0)**|_public void_|子Nodeを追加します。|
 |**RemoveChild(Node child)**|_public void_|子Nodeを外します。|
 |**RemoveFromParent()**|_public void_|親Nodeから自分を外します。|
-|**LoopDo()**|_public sealed override void_|親・子NodeのUpdateDo()とDraw()を実行します。|
+|**LoopDo()**|_public sealed override void_|親・子NodeのUpdate()とDraw()を実行します。|
 |**Dispose(bool isFinalize)**|_protected override void_|親・子Nodeの終了処理を実行します。|
 |**DrawEnable()**|public sealed override void|親・子Nodeの描画を有効にします。|
 |**DrawDisable()**|public sealed override void|親・子Nodeの描画を無効にします。|
