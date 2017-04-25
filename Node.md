@@ -4,8 +4,8 @@
 このクラスは[GameObject](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/GameObject)を継承しています。
 
 [GameObject](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/GameObject)に親子関係を設定出来る様に拡張したクラスです。<br>
-毎フレームの処理は親ノードから先に呼ばれます。<br>
-その後、子ノードはレイヤーが低い順から呼ばれ、終了処理はレイヤーの高い順から呼ばれます。<br>
+毎フレームの処理は親Nodeから先に呼ばれます。<br>
+その後、子Nodeはレイヤーが低い順から呼ばれ、終了処理はレイヤーの高い順から呼ばれます。<br>
 子の親は1つだけですが、親は子をいくつも持つ事が出来ます。<br>
 子の管理は[ChildList](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/ChildList)が管理します。
 
@@ -15,8 +15,8 @@
 |名前|属性|概要|
 |:--|:--|:--|
 |**layer**|_private int_|レイヤーです。|
-|**parent**|_private Node_|親ノードです。|
-|**childList**|_private ChildList_|親ノードの子ノードリストです。|
+|**parent**|_private Node_|親Nodeです。|
+|**childList**|_private ChildList_|親Nodeの子Nodeリストです。|
 
 ## Propertys
 |名前|属性|概要|
@@ -31,18 +31,18 @@
 ## Functions
 |名前|属性|概要|
 |:--|:--|:--|
-|**UpdateXAxes()**|_private void_|親・子ノード共にX軸を更新します。|
-|**GetAllChildren()**|_public List<Node>_|子ノードのリストを返します。|
-|**SetParent(Node _parent)**|_private void_|親ノードをセットします。|
-|**AddChild(Node child,int _layer=0)**|_public void_|子ノードを追加します。|
-|**RemoveChild(Node child)**|_public void_|子ノードを外します。|
-|**RemoveFromParent()**|_public void_|親ノードから自分を外します。|
-|**LoopDo()**|_public sealed override void_|親ノードと全ての子ノードのUpdateDo()とDraw()を実行します。|
-|**Dispose(bool isFinalize)**|_protected override void_|親ノードと全ての子ノードの終了処理を実行します。|
-|**DrawEnable()**|public sealed override void|親ノードと全ての子ノードの描画を有効にします。|
-|**DrawDisable()**|public sealed override void|親ノードと全ての子ノードの描画を無効にします。|
-|**Pause()**|_public sealed override void_|親ノードと全ての子ノードのUpdateDo()を停止します。|
-|**Resume()**|_public sealed override void_|親ノードと全ての子ノードのUpdateDo()を再開します。|
+|**UpdateXAxes()**|_private void_|親・子Node共にX軸を更新します。|
+|**GetAllChildren()**|_public List<Node>_|子Nodeのリストを返します。|
+|**SetParent(Node _parent)**|_private void_|親Nodeをセットします。|
+|**AddChild(Node child,int _layer=0)**|_public void_|子Nodeを追加します。|
+|**RemoveChild(Node child)**|_public void_|子Nodeを外します。|
+|**RemoveFromParent()**|_public void_|親Nodeから自分を外します。|
+|**LoopDo()**|_public sealed override void_|親・子NodeのUpdateDo()とDraw()を実行します。|
+|**Dispose(bool isFinalize)**|_protected override void_|親・子Nodeの終了処理を実行します。|
+|**DrawEnable()**|public sealed override void|親・子Nodeの描画を有効にします。|
+|**DrawDisable()**|public sealed override void|親・子Nodeの描画を無効にします。|
+|**Pause()**|_public sealed override void_|親・子NodeのUpdateDo()を停止します。|
+|**Resume()**|_public sealed override void_|親・子NodeのUpdateDo()を再開します。|
 ||||
-|**Attach()**|_protected virtual void_|親ノードに取り付けられた際に呼ばれる関数です。|
-|**Detach()**|_protected virtual void_|親ノードから取り外された際に呼ばれる関数です。|
+|**Attach()**|_protected virtual void_|親Nodeに取り付けられた際に呼ばれる関数です。|
+|**Detach()**|_protected virtual void_|親Nodeから取り外された際に呼ばれる関数です。|
