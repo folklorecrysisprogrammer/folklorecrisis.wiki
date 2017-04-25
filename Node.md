@@ -31,7 +31,7 @@
 |名前|属性|概要|
 |:--|:--|:--|
 |**UpdateXAxes()**|_private void_|親・子Node共にX軸を更新します。|
-|**GetAllChildren()**|_public List<Node>_|子Nodeのリストを返します。|
+|**GetAllChildren()**|_public List<[Node](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Node)>_|子Nodeのリストを返します。|
 |**SetParent(Node _parent)**|_private void_|親Nodeをセットします。|
 |**AddChild(Node child,int _layer=0)**|_public void_|子Nodeを追加します。|
 |**RemoveChild(Node child)**|_public void_|子Nodeを外します。|
