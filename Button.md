@@ -10,10 +10,14 @@
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
 |**point**|_private Point_|new Point(new Node())||
-|**MouseDown**|_public event Handler_|||
+|**MouseDown**|_public event Handler_||イベントハンドラーです。|
 
 ## Functions
 |名前|属性|概要|
 |:--|:--|:--|
-|**Update()**|_public override IEnumerator_|CoroutineクラスのUpdate関数をオーバーライドしています。|
-|**Handler()**|_public delegate void_||
+|**Update()**|_public override IEnumerator_|クリックの判定を行います。|
+
+## Delegate
+|名前|属性|
+|:--|:--|
+|**Handler()**|_public delegate void_|
