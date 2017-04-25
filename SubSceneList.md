@@ -4,9 +4,9 @@
 ***
 
 ## Propertys
-|名前|属性|get|set|
-|:--|:--|:--|:--|
-|**GetList**|_public List<Scene>_|list|Sceneのリストを返します。|
+|名前|属性|概要|
+|:--|:--|:--|
+|**GetList**|_public List<Scene>_|Sceneのリストを返します。|
 
 ## Functions
 |名前|属性|概要|
