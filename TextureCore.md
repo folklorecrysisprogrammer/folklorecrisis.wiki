@@ -1,5 +1,3 @@
-# このページは編集途中の物です。
-
 ## Description
 このクラスは[IDisposable](https://msdn.microsoft.com/ja-jp/library/system.idisposable(v=vs.110).aspx)を継承しています。
 
@@ -8,12 +6,12 @@
 ## Variables
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
-|**refCount**|_private int_|0||
+|**refCount**|_private int_|0|参照数のカウンタ。|
 
 ## Propertys
-|名前|属性|get|set|
-|:--|:--|:--|:--|
-|**Gh**|_public int_|||
+|名前|属性|概要|
+|:--|:--|:--|
+|**Gh**|_public int_|グラフィックハンドル。|
 
 ## Functions
 |名前|属性|概要|
