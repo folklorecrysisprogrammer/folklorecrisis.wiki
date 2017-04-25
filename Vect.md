@@ -1,5 +1,3 @@
-# このページは編集途中の物です。
-
 ## Description
 Vectの構造体。
 
@@ -8,21 +6,21 @@ Vectの構造体。
 ## Variables
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
-|**x**|_public double_|||
-|**y**|_public double_|||
+|**x**|_public double_||X成分。|
+|**y**|_public double_||Y成分|
 
 ## Functions
 |名前|属性|概要|
 |:--|:--|:--|
-|**Vect(double _x,double _y)**|_public_|x = _x;y = _y|
-|**SetVect(double _x,double _y)**|_public void_|x = _x;y = _y|
-|**Size()**|_public double_|Math.Sqrt(x * x + y * y)|
-|**Dot(Vect v)**|_public double_|x * v.x + y * v.y|
-|**Cross(Vect v)**|_public double_|x * v.y -v.x *y|
-|**RotationTo(Vect cv, double angle)**|_public Vect_|return vv|
-|**RotationToX(Vect cv, double angle)**|_public double_|return _x|
-|**RotationToY(Vect cv, double angle)**|_public double_|return _y|
-|**MakeAngle(double angle)**|_static public Vect_|return new Vect(Math.Cos(Utility.DegToRad(angle)), Math.Sin(Utility.DegToRad(angle)))|
+|**Vect(double _x,double _y)**|_public_|x、yのセット。<br>コンストラクタ。|
+|**SetVect(double _x,double _y)**|_public void_|x、yのセット。|
+|**Size()**|_public double_|ベクトルの大きさを返す。|
+|**Dot(Vect v)**|_public double_|内積を返す。|
+|**Cross(Vect v)**|_public double_|外積を返す。|
+|**RotationTo(Vect cv, double angle)**|_public Vect_|cvを中心としてangle（度数法）分回転させた位置ベクトルを返す。|
+|**RotationToX(Vect cv, double angle)**|_public double_|RotationTo関数のX成分のみを返す。|
+|**RotationToY(Vect cv, double angle)**|_public double_|RotationTo関数のY成分のみを返す。|
+|**MakeAngle(double angle)**|_static public Vect_|角度から単位ベクトルを生成して返す。|
 
 ## Operators
 >**Vect同士の足し算**<br>
