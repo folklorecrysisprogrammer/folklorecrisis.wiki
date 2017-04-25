@@ -2,13 +2,15 @@
 排他制御可能なList。<br>
 このクラスは、外部からListTypeとItemTypeを受け取ります。
 
+継承先として、[ChildList](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/ChildList)、[SubSceneList](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/SubSceneList)
+
 ***
 
 ## Variables
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
 |**list**|_protected ListType_|new ListType()|排他制御対象のリスト。|
-|**moveItemList**|_private List<MoveItem>_|new List<MoveItem>()|リストの移動予約。|
+|**moveItemList**|_private List<_MoveItem_>_|new List<_MoveItem_>()|リストの移動予約。|
 |**lockCount**|_int_|0|要素の追加・削除しないためのロックのカウント。|
 
 ## Functions
