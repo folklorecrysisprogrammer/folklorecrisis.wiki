@@ -1,6 +1,7 @@
 ## Description
 Update関数を実行、管理しているクラスです。
 
+おもな継承先として、[GameObject](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/GameObject)、[Component](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Component)があります。
 ***
 
 ### Variables
