@@ -7,7 +7,7 @@
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
 |**color**|_private uint_|DX.GetColor(255,255,255)|文字の色情報。|
-|**rect**|_private　Size_||文字列の長さ。|
+|**rect**|_private [Size](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Size)_||文字列の長さ。|
 |**text**|_private string_||表示する文字列。|
 
 ## Propertys
