@@ -48,7 +48,7 @@
 |**LoopDo()**|_public virtual void_|Update()を実行します。|
 |**Dispose()**|_public void_|Dispose(false)を実行します。|
 |**Dispose(bool isFinalize)**|_protected virtual void_|実際の終了を実行します。|
-|**~GameObject()**|_void_||
+|**~GameObject()**|||
 |**Draw()**|_public virtual void_|描画する関数です。<br>任意にオーバーライド出来ます。<br>この関数内で描画した場合、レイヤーの関係が反映され、drawFlagがtrueの時に呼ばれます。|
 |||
 |**UpdateAngle()**|_protected virtual void_|Angleが変更された場合に実行される。|
