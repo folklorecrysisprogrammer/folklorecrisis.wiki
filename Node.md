@@ -1,5 +1,6 @@
 ## Description
-このクラスは[GameObject](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/GameObject)を継承しています。
+このクラスは[GameObject](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/GameObject)を継承しています。<br>
+また、主な継承先として[Colision](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Colision)、[Scene](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Scene)があります。
 
 [GameObject](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/GameObject)に親子関係を設定出来る様に拡張したクラスです。<br>
 毎フレームの処理は親Nodeから先に呼ばれます。<br>
@@ -14,14 +15,14 @@
 |:--|:--|:--|
 |**layer**|_private int_|レイヤーです。|
 |**parent**|_private Node_|親Nodeです。|
-|**childList**|_private ChildList_|親Nodeの子Nodeリストです。|
+|**childList**|_private [ChildList](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/ChildList)_|親Nodeの子Nodeリストです。|
 
 ## Propertys
 |名前|属性|概要|
 |:--|:--|:--|
 |**Layer**|_public int_|layerの値を取得します。|
 |**Parent**|_public Node_|parentを取得します。|
-|**GlobalPos**|_public Vect_|parentのグローバル座標を取得します。|
+|**GlobalPos**|_public [Vect](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Vect)_|parentのグローバル座標を取得します。|
 |**GlobalAngle**|_public double_|parentのグローバル角度を取得します。<br>（度数法）|
 |**GlobalOpacity**|_public byte_|parentのグローバル不透明度を取得します。(0～255)|
 |**Angle**|_public override double_|angleの値を取得、代入します。代入時、UpdateXAxes()を実行します。|
