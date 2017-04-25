@@ -1,6 +1,6 @@
 ## Description
 物の形を表す基底クラスです。<br>
-主な継承先として、[Rect](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Rect)、[Point](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Point)があります。
+主な継承先として、[Rect](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Rect)、[Point](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Point)があります。<br>
 継承先にある[Rect](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Rect)、[Point](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Point)を前提とした関数も含まれています。
 
 ***
