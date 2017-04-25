@@ -1,5 +1,3 @@
-# このページは編集途中の物です。
-
 ## Description
 このクラスは[Shape](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Shape)を継承しています。
 
@@ -15,9 +13,9 @@
 ## Functions
 |名前|属性|概要|
 |:--|:--|:--|
-|**Rect(Node _node,Size _size) : base(_node)**|_public_|size = _size;|
-|**DebugDraw()**|_public override void_||
+|**Rect(Node _node,Size _size) : base(_node)**|_public_|Nodeに四角形を設定します。|
+|**DebugDraw()**|_public override void_|デバッグ時の描画関数。|
 |**SetCorner()**|_private void_|cornerを計算で求める。|
 |**CheckHit(Rect rect)**|_public override bool_|falseが返します。|
-|**CheckHit(Shape shape)**|_public override bool_|shape.CheckHit(this)を返します。|
-|**CheckHit(Point point)**|_public override bool_||
+|**CheckHit(Shape shape)**|_public override bool_|シェイプとの衝突判定を返します。|
+|**CheckHit(Point point)**|_public override bool_|点との衝突判定を返します。|
