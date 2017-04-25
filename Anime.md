@@ -21,4 +21,4 @@
 |:--|:--|:--|
 |**Update()**|_public override IEnumerator_|アニメーションを実行します。|
 |**AddTexture(string path)**|_public void_|アニメーション画像をpathから追加します。|
-|**AddTexture(Texture texture)**|_public void_|アニメーション画像をtextureから追加します。|
+|**AddTexture([Texture](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Texture) texture)**|_public void_|アニメーション画像をtextureから追加します。|
