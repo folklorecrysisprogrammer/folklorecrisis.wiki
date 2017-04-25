@@ -1,5 +1,3 @@
-# このページは編集途中の物です。
-
 ## Description
 画像のメモリを管理するクラスです。
 
@@ -8,8 +6,8 @@
 ## Variables
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
-|**textureList**|_static public Dictionary<string, TextureCore>_|new Dictionary<string, TextureCore>()||
-|**textureAtlasList**|_static public List<TextureCore>_|new List<TextureCore>()||
+|**textureList**|_static public Dictionary<string, TextureCore>_|new Dictionary<string, TextureCore>()|画像キャッシュデータ。|
+|**textureAtlasList**|_static public List<TextureCore>_|new List<TextureCore>()|分割画像キャッシュデータ。|
 
 ## Functions
 |名前|属性|概要|
