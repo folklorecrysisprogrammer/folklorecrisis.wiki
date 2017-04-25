@@ -1,5 +1,3 @@
-# このページは編集途中の物です。
-
 ## Description
 このクラスは[Node](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Node)を継承しています。
 
@@ -9,15 +7,15 @@
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
 |**control**|_public Control_|null||
-|**windowX**|_private int_|||
-|**windowY**|_private int_|||
+|**windowX**|_private int_||画面の横幅。|
+|**windowY**|_private int_||画面の縦幅。|
 
 ## Propertys
-|名前|属性|get|set|
-|:--|:--|:--|:--|
-|**GetControl**|_public Control_|control||
-|**WindowX**|_public int_|WindowのWidth||
-|**WindowY**|_public int_|WindowのHeight||
+|名前|属性|概要|
+|:--|:--|:--|
+|**GetControl**|_public Control_|controlの値を取得。|
+|**WindowX**|_public int_|WindowのWidthの値を取得。|
+|**WindowY**|_public int_|WindowのHeightの値を取得。|
 
 ## Functions
 |名前|属性|概要|
