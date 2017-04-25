@@ -21,7 +21,7 @@
 |**selectColor**|_private uint_|DX.GetColor(200,200,0)|入力文字列の選択部分の色。|
 |**selectEdgeColor**|_private uint_|DX.GetColor(100,100,100)|入力文字列の選択部分の縁の色。|
 |**imeColor**|_private uint_|DX.GetColor(200,20,200)|IME使用時の入力文字列の色。|
-|**rect**|_private Size_||文字列の縦横幅。|
+|**rect**|_private [Size](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Size)_||文字列の縦横幅。|
 |**DrawWidth**|_public double_||描画の横幅。|
 |**DrawHeight**|_public const double_|16|描画の縦幅。|
 |**keyHandle**|_private int_|DX.MakeKeyInput(10000, DX.FALSE, DX.FALSE, DX.FALSE)|キー入力用ハンドル。|
