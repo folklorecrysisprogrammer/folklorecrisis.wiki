@@ -1,5 +1,3 @@
-# このページは編集途中の物です。
-
 ## Description
 排他制御可能なList。<br>
 このクラスは、外部からListTypeとItemTypeを受け取ります。
@@ -9,9 +7,9 @@
 ## Variables
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
-|**list**|_protected ListType_|new ListType()||
-|**moveItemList**|_private List<MoveItem>_|new List<MoveItem>()||
-|**lockCount**|_int_|0||
+|**list**|_protected ListType_|new ListType()|排他制御対象のリスト。|
+|**moveItemList**|_private List<MoveItem>_|new List<MoveItem>()|リストの移動予約。|
+|**lockCount**|_int_|0|要素の追加・削除しないためのロックのカウント。|
 
 ## Functions
 |名前|属性|概要|
