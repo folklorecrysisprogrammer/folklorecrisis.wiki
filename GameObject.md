@@ -47,7 +47,7 @@
 |**DrawDisable()**|_public virtual void_|描画を無効にします。|
 |**Pause()**|_public virtual void_|コルーチンとコンポーネントを一時停止します。|
 |**Resume()**|_public virtual void_|コルーチンとコンポーネントの一時停止を解除します。|
-|**LoopDo()**|_public virtual void_|毎ループ、コルーチンとコンポーネントのUpdateDo()を実行します。|
+|**LoopDo()**|_public virtual void_|Update()を実行します。|
 |**Dispose()**|_public void_|Dispose(false)を実行します。|
 |**Dispose(bool isFinalize)**|_protected virtual void_|実際の終了を実行します。|
 |**~GameObject()**|_void_||
