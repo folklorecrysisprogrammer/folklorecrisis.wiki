@@ -1,5 +1,3 @@
-# このページは編集途中の物です。
-
 ## Description
 このクラスは[Colision](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Colision)を継承しています。
 
@@ -13,9 +11,9 @@
 |**rect**|_private Size_||テクスチャーの縦幅と横幅。|
 
 ## Propertys
-|名前|属性|get|set|
-|:--|:--|:--|:--|
-|**Rect**|_public Size_|rect||
+|名前|属性|概要|
+|:--|:--|:--|
+|**Rect**|_public Size_|rectの値を取得します。|
 
 ## Functions
 |名前|属性|概要|
