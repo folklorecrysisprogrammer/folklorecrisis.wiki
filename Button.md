@@ -9,7 +9,7 @@
 ## Variables
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
-|**point**|_private Point_|new Point(new Node())||
+|**point**|_private Point_|new Point(new Node())|マウスポインタの位置を保存します。|
 |**MouseDown**|_public event Handler_||イベントハンドラーです。|
 
 ## Functions
