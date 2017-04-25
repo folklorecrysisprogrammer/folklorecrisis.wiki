@@ -19,5 +19,5 @@
 |**NotUsing()**|_public bool_|何にも参照されていなければtrueを返します。|
 |**Retain()**|_public void_|参照数を1増やします。|
 |**Release()**|_public void_|参照数を1減らします。|
-|**TextureCore(int _gh)**|_public_|コンストラクタ|
+|**TextureCore(int _gh)**|_public_|_ghをprivateでGhに代入します。|
 |**Dispose()**|_public void_|画像を解放します。|
