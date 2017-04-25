@@ -1,6 +1,7 @@
 ## Description
 このクラスは[Coroutine](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Coroutine)と[IDisposable](https://msdn.microsoft.com/ja-jp/library/system.idisposable(v=vs.110).aspx)を継承しています。<br>
-また、主な継承先として[Node](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Node)、[Component](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/component)があります。<br>
+また、主な継承先として[Node](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Node)、[Component](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/component)があります。
+
 ゲームで使用するオブジェクトの基底クラスです。<br>
 毎フレーム行う処理がある場合、Update()をオーバーライドする事が出来ます。
 
