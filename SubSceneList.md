@@ -1,12 +1,12 @@
 ## Description
-このクラスは[ExclusiveList](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/ExclusiveList)<List<Scene>,Scene>
+このクラスは[ExclusiveList](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/ExclusiveList)<List<Scene>,Scene>を継承しています。
 
 ***
 
 ## Propertys
 |名前|属性|get|set|
 |:--|:--|:--|:--|
-|**GetList**|_public List<Scene>_|list||
+|**GetList**|_public List<Scene>_|list|Sceneのリストを返します。|
 
 ## Functions
 |名前|属性|概要|
