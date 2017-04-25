@@ -1,7 +1,8 @@
 # このページは編集途中の物です。
 
 ## Description
-このクラスは[Component](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Component)と[Sprite](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Sprite)を継承しています。
+このクラスは[Component](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Component)を継承しています。<br>
+また、このクラスは[Sprite](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Sprite)以外のクラスにはコンポーネントとして取り付けられません。
 
 ***
 
@@ -13,13 +14,13 @@
 |**speed**|_private uint_|0|コマ送りの速さ（フレーム単位）|
 
 ## Propertys
-|名前|属性|get|set|
-|:--|:--|:--|:--|
-|**Speed**|_public uint_|speed|speed = value|
+|名前|属性|概要|
+|:--|:--|:--|
+|**Speed**|_public uint_|speedの値を取得、代入します。|
 
 ## Functions
 |名前|属性|概要|
 |:--|:--|:--|
-|**Update()**|_public override IEnumerator_|アニメーションする。|
-|**AddTexture(string path)**|_public void_|アニメーション画像を追加。|
-|**AddTexture(Texture texture)**|_public void_|アニメーション画像を追加。|
+|**Update()**|_public override IEnumerator_|アニメーションを実行します。|
+|**AddTexture(string path)**|_public void_|アニメーション画像をpathから追加します。|
+|**AddTexture(Texture texture)**|_public void_|アニメーション画像をtextureから追加します。|
