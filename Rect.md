@@ -17,5 +17,5 @@
 |**DebugDraw()**|_public override void_|デバッグ時の描画関数。|
 |**SetCorner()**|_private void_|cornerを計算で求める。|
 |**CheckHit(Rect rect)**|_public override bool_|falseが返します。|
-|**CheckHit(Shape shape)**|_public override bool_|シェイプとの衝突判定を返します。|
-|**CheckHit(Point point)**|_public override bool_|点との衝突判定を返します。|
+|**CheckHit(Shape shape)**|_public override bool_|引数との衝突判定を返します。|
+|**CheckHit(Point point)**|_public override bool_|引数との衝突判定を返します。|
