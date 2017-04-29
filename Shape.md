@@ -14,7 +14,7 @@
 |名前|属性|概要|
 |:--|:--|:--|
 |**Shape([Node](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Node) _node)**|_public_|nodeに引数を代入します。|
-|**DebugDraw()**|_public abstract void_|デバッグ時の描画関数。<br>また、任意でオーバーライド出来ます。|
-|**CheckHit([Shape](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Shape) shape)**|_public abstract bool_|引数との衝突判定を返します。<br>また、任意でオーバーライド出来ます。|
-|**CheckHit([Rect](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Rect) shape)**|_public abstract bool_|引数との衝突判定を返します。<br>また、任意でオーバーライド出来ます。|
-|**CheckHit([Point](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Point) shape)**|_public abstract bool_|引数との衝突判定を返します。<br>また、任意でオーバーライド出来ます。|
+|**DebugDraw()**|_public abstract void_|デバッグ時の描画関数。|
+|**CheckHit([Shape](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Shape) shape)**|_public abstract bool_|引数との衝突判定を返します。|
+|**CheckHit([Rect](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Rect) shape)**|_public abstract bool_|引数との衝突判定を返します。|
+|**CheckHit([Point](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Point) shape)**|_public abstract bool_|引数との衝突判定を返します。|
