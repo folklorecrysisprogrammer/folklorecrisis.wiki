@@ -42,6 +42,8 @@
 |**DrawDisable()**|public sealed override void|親・子Nodeの描画を無効にします。|
 |**Pause()**|_public sealed override void_|親・子NodeのUpdateDo()を停止します。|
 |**Resume()**|_public sealed override void_|親・子NodeのUpdateDo()を再開します。|
+|**ChangeGlobalPos(Vect localPos)**|_public Vect_|ローカル座標をグローバル座標に変換。|
+|**ChangeLocalPos(Vect globalPos)**|_public Vect_|グローバル座標をローカル座標に変換。|
 ||||
 |**Attach()**|_protected virtual void_|親Nodeに取り付けられた際に呼ばれる関数です。|
 |**Detach()**|_protected virtual void_|親Nodeから取り外された際に呼ばれる関数です。|
