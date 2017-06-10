@@ -6,32 +6,18 @@
 ## Variables
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
-|**dxKeyCode**|_static int[]_||DXライブラリとenum KeyCodeとの互換性を保つための変数。|
-|**buttonDown**|_static ButtonEvent[]_|new ButtonEvent[dxKeyCode.Length]|押された瞬間に呼ばれるイベント。|
-|**buttonUp**|_static ButtonEvent[]_|new ButtonEvent[dxKeyCode.Length]|離した瞬間に呼ばれるイベント。|
-|**buttonKeepUp**|_static ButtonEvent[]_|new ButtonEvent[dxKeyCode.Length]|離し続けている時に呼ばれるイベント。|
-|**buttonKeepDown**|_static ButtonEvent[]_|new ButtonEvent[dxKeyCode.Length]|押し続けている時に呼ばれるイベント。|
-|**keyData**|_static int[]_|new int[dxKeyCode.Length]|キー入力状態を保持する変数。|
+|**keyList**|_static Dictionary<int,Key>_|new Dictionary<int, Key>()|キーリスト。|
+|**MouseList**|_static Dictionary<int, Mouse>_|new Dictionary<int, Mouse>()|マウスクリックリスト。|
 
 ## Functions
 |名前|属性|概要|
 |:--|:--|:--|
-|**AddButtonEvent(ButtonType bt,KeyCode k,ButtonEvent.Handler h)**|_static public void_|Buttonイベントに関数を追加します。|
-|**DeleteButtonEvent(ButtonType bt,KeyCode k,ButtonEvent.Handler h)**|_static public void_|Buttonイベントから関数を削除します。|
-|**GiveKey(KeyCode k)**|_static public int_|特定キーの状態を返します。|
-|**GetKey()**|_static public void_|メインループで呼び出すべき処理。|
-
->**KeyCode**
->_public enum_<br>
->キーコードの定義です。
-
->**ButtonType**
->_public enum_<br>
->ボタン状態の定義です。
-
->**ButtonEvent**
->_public struct_<br>
->ボタンイベントの構造体です。
->>**Handler()** _public delegate void_<br>
->>**Event** _public event_<br>
->>**EventDo()** _public void_
+|**AddButtonEvent(ButtonType bt,int keyCode,Action func)**|_static public void_|Buttonイベントに関数を追加します。|
+|**DeleteButtonEvent(ButtonType bt,int keyCode,Action func)**|_static public void_|Buttonイベントから関数を削除します。|
+|**AddMouseButtonEvent(ButtonType bt,int keyCode,Action func)**|_static public void_|MouseButtonイベントに関数を追加します。|
+|**DeleteMouseButtonEvent(ButtonType bt,int keyCode,Action func)**|_static public void_|MouseButtonイベントから関数を削除します。|
+|**ResistKey(int keycode)**|_static public void_|使用するキーを登録。|
+|**ResistMouse(int keycode)**|_static public void_|使用するマウスボタンを登録。|
+|**GiveKey(int keycode)**|_static public int_|特定キーの状態を得る。|
+|**GiveMouse(int keycode)**|_static public int_|特定マウスの状態を得る。|
+|**UpdateKey()**|_static internal void_|各種ボタンの状態を監視、更新し、イベントを呼ぶ。|
