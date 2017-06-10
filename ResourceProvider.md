@@ -14,4 +14,4 @@
 |**Clone()**|_public abstract SubClassT_|複製のインターフェイス|
 |**Dispose()**|_public void_|Dispose(false)|
 |**Dispose(bool isFinalize)**|_private void_|Disposeします。|
-|**~ResourceProvider**|__|デストラクタ|
+|**~ResourceProvider**||デストラクタ|
