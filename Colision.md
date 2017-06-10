@@ -16,4 +16,4 @@
 ## Functions
 |名前|属性|概要|
 |:--|:--|:--|
-|**Draw()**|_public override void_|デバッグ時の描画処理の関数。|
+|**DebugDraw()**|_public void_|当たり判定の描画処理。|
