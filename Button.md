@@ -8,14 +8,13 @@
 |名前|属性|初期値|概要|
 |:--|:--|:--|:--|
 |**point**|_private [Point](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Point)_|new [Point](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Point)(new [Node](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Node)())|マウスポインタの位置を保存します。|
-|**MouseDown**|_public event Handler_||イベントハンドラーです。|
 
 ## Functions
 |名前|属性|概要|
 |:--|:--|:--|
-|**Update()**|_public override IEnumerator_|クリックの判定を行います。|
+|**IeUpdate()**|_public override IEnumerator_|クリックの判定を行います。|
 
-## Delegate
+## Handler
 |名前|属性|
 |:--|:--|
-|**Handler()**|_public delegate void_|
+|**MouseDown**|_public event Handler_|
