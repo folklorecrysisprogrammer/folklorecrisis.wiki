@@ -38,11 +38,13 @@
 |**Opacity**|_public virtual byte_|opacityの値を取得、代入をします。|
 |**DrawFlag**|_public bool_|drawFlagの値を取得します。|
 |**DisposedFlag**|_public bool_|disposedFlagの値を取得します。|
+|**ScaleX**|_public double_|scale.xの値を取得、代入します。|
+|**ScaleY**|_public double_|scale.yの値を取得、代入します。|
 
 ## Functions
 |名前|属性|概要|
 |:--|:--|:--|
-|**AddComponent()**|_public void_|componentsに[Corotine](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Corotine)型のクラスを追加します。|
+|**AddComponent(Coroutine component)**|_internal void_|componentsに[Corotine](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Corotine)型のクラスを追加します。|
 |**DrawEnable()**|_public virtual void_|描画を有効にします。|
 |**DrawDisable()**|_public virtual void_|描画を無効にします。|
 |**Pause()**|_public virtual void_|コルーチンとコンポーネントを一時停止します。|
@@ -50,9 +52,9 @@
 |**LoopDo()**|_public virtual void_|Update()を実行します。|
 |**Dispose()**|_public void_|Dispose(false)を実行します。|
 |**Dispose(bool isFinalize)**|_protected virtual void_|実際の終了を実行します。|
-|**~GameObject()**|||
+|**~GameObject()**||Dispose(true)|
 |**Draw()**|_public virtual void_|描画する関数です。<br>任意にオーバーライド出来ます。<br>この関数内で描画した場合、レイヤーの関係が反映され、drawFlagがtrueの時に呼ばれます。|
-|||
+||||
 |**UpdateAngle()**|_protected virtual void_|Angleが変更された場合に実行される。|
 |**UpdateLocalPos()**|_protected virtual void_|LocalPosが変更された場合に実行される。|
 |**UpdateScale()**|_protected virtual void_|Scaleが変更された場合に実行される。|
