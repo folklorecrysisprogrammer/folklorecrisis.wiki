@@ -1,5 +1,5 @@
 ## Description
-このクラスは[IDisposable](https://msdn.microsoft.com/ja-jp/library/system.idisposable(v=vs.110).aspx)を継承します。
+TextureCoreを保存するクラス。
 
 ***
 
@@ -18,6 +18,4 @@
 |:--|:--|:--|
 |**Texture([TextureCore](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/TextureCore) _textureCore)**|_public_|[TextureCore](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/TextureCore)の参照数を増やします。|
 |**Clone()**|_public [Texture](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/Texture)_|複製します。|
-|**Dispose()**|_public void_|[TextureCore](https://github.com/folklorecrysisprogrammer/folklorecrisis/wiki/TextureCore)の参照数を1減らします。|
-|**Dispose(bool isFinalize)**|_private void_|実際の終了処理の実行。|
-|**~Texture()**|||
+|**GetITexture()**|_public ITexture_|_Texture(this)を返します。|
